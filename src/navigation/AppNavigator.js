@@ -21,7 +21,16 @@ export default function AppNavigator() {
         detachInactiveScreens={IS_WEB}
         screenOptions={
           IS_WEB
-            ? { headerShown: false }
+            ? {
+                headerShown: false,
+                cardStyle: {
+                  flex: 1,
+                  height: '100%',
+                  maxHeight: '100%',
+                  overflow: 'hidden',
+                  backgroundColor: '#F5F7FA',
+                },
+              }
             : {
                 headerShown: false,
                 cardStyle: { flex: 1, backgroundColor: '#F5F7FA' },
